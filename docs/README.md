@@ -6,6 +6,7 @@ Read in this order:
 2. [github.md](github.md): what renders in a README `<img>` and what fails, per browser engine.
 3. [optimization.md](optimization.md): byte and frame budgets, sizes of every example here, learnings.
 4. [case-study.md](case-study.md): how the Mainplane README hero was built, failures included.
+5. [pixel-art-to-svg.md](pixel-art-to-svg.md): a whole video (Bad Apple!!) as a frame-perfect pixel SVG.
 
 ## Tools
 
